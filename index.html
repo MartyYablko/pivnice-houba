@@ -1,0 +1,413 @@
+<!doctype html>
+<html lang="cs">
+  <head>
+    <meta charset="utf-8" />
+    <title>Pivnice Houba</title>
+    <meta
+      name="claude:search"
+      content="Hravý web hospody Pivnice Houba v Ústí nad Labem-Neštěmicích k pronájmu na svatby, oslavy a firemní akce. Provází ho kreslený houbový děda Bedla, dá se tu čepovat pivo na rysku, hledat schované hřiby a poskládat poptávku na akci. Jsou tu fotky, otevírací doba a adresa."
+    />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <nav aria-label="Hlavní">
+        <a href="#akce">Akce</a><a href="#prostory">Prostory</a><a href="#pivo">Hra</a
+        ><a href="#plan">Plánovač</a><a href="#kontakt">Kontakt</a>
+      </nav>
+      <div class="say">
+        <h1>Pivnice Houba</h1>
+        <p>Hospoda se dvěma zahrádkami k pronájmu na svatby, oslavy i firemní akce.</p>
+        <a class="btn" href="#plan">Naplánovat akci</a>
+      </div>
+      <div class="stage">
+        <img
+          class="scene"
+          src="fotky/zahradka.jpg"
+          alt="Zahrádka Pivnice Houba s dřevěnými stoly, slunečníky a pergolou"
+        />
+        <p class="bub" id="bub" aria-live="polite">
+          Vítejte! Jsem děda Bedla a rostu tu od otvíračky. Ťukněte na mě.
+        </p>
+        <button class="deda" id="ded" aria-label="Děda Bedla, ťukněte pro další hlášku">
+          <svg viewBox="0 0 240 320" aria-hidden="true">
+            <g id="deda">
+              <path d="M40 312q14-26 44-20 34-14 72 0 32-6 46 20z" fill="#5f9a48" />
+              <path d="M82 100h76q-2 70 4 120 4 50 12 84-54 14-108 0 8-34 12-84 6-50 4-120z" fill="#f4e3c1" />
+              <path d="M136 100h22q-2 70 4 120 4 50 12 84-14 5-32 6 4-110-6-210z" fill="#d9bd8c" />
+              <path d="M74 214q46 16 92 0 4 46 10 74-56 14-112 0 6-30 10-74z" fill="#0f4635" />
+              <path d="M112 221h16l4 74h-24z" fill="#f4e3c1" />
+              <g fill="#f6b02c">
+                <circle cx="103" cy="240" r="4" />
+                <circle cx="101" cy="262" r="4" />
+                <circle cx="137" cy="240" r="4" />
+                <circle cx="139" cy="262" r="4" />
+              </g>
+              <path
+                d="M78 226q-34 14-28 42 4 12 20 8"
+                fill="none"
+                stroke="#d9bd8c"
+                stroke-width="15"
+                stroke-linecap="round"
+              />
+              <g class="arm">
+                <path
+                  d="M164 224q34 8 38-28"
+                  fill="none"
+                  stroke="#f4e3c1"
+                  stroke-width="15"
+                  stroke-linecap="round"
+                />
+                <path d="M186 146h36l-4 54h-28z" fill="#f6b02c" />
+                <path d="M208 150h9l-3 46h-8z" fill="#d98a14" />
+                <path d="M183 150c-5-14 8-18 13-13 4-9 18-7 19 1 9-3 14 5 9 13z" fill="#fffdf5" />
+                <path d="M188 160c-19-3-19 28 2 28" fill="none" stroke="#fbe6b4" stroke-width="6" />
+                <circle cx="194" cy="186" r="10" fill="#f4e3c1" />
+              </g>
+              <g fill="#fff">
+                <circle cx="102" cy="146" r="12" />
+                <circle cx="138" cy="146" r="12" />
+              </g>
+              <g class="pup" fill="#14281f">
+                <circle cx="102" cy="147" r="5.5" />
+                <circle cx="138" cy="147" r="5.5" />
+              </g>
+              <g class="lid" fill="#e6cfa2">
+                <circle cx="102" cy="146" r="12.5" />
+                <circle cx="138" cy="146" r="12.5" />
+              </g>
+              <path
+                d="M86 134q14-14 30-2M124 132q16-12 30 2"
+                fill="none"
+                stroke="#fff"
+                stroke-width="8"
+                stroke-linecap="round"
+              />
+              <path d="M80 172q40-14 80 0 8 52-40 66-48-14-40-66z" fill="#fff" />
+              <path d="M104 200q16 14 32 0-4 18-16 18t-16-18z" fill="#8a2f22" />
+              <path
+                d="M120 176q-14-8-34 4-10 8-20 2 8 22 32 20 16-2 22-12 6 10 22 12 24 2 32-20-10 6-20-2-20-12-34-4z"
+                fill="#e4e8e2"
+              />
+              <ellipse cx="120" cy="168" rx="15" ry="13" fill="#e58f6b" />
+              <ellipse cx="115" cy="163" rx="5" ry="4" fill="#f5b899" />
+              <path
+                d="M10 112C20 50 78 28 120 22s0 0 0 0c42 6 100 28 110 90-60 24-160 24-220 0z"
+                fill="#dcc096"
+              />
+              <path d="M160 32c40 16 64 44 70 80-20 8-44 13-70 15 18-34 18-64 0-95z" fill="#b8925f" />
+              <path d="M22 116q98 34 196 0-98 6-196 0z" fill="#fff3d6" />
+              <g fill="#7a4526">
+                <path d="M94 30q26-18 52 0 4 14-26 16-30-2-26-16z" />
+                <path
+                  d="M58 60l18-6 4 12-18 6zM98 62l20-2 2 12-20 2zM146 58l18 6-6 12-16-8zM34 92l16-6 6 12-18 6zM78 92l20-4 4 12-20 4zM126 88l20 2-2 13-20-3zM172 86l18 8-6 12-18-8zM194 66l12 10-8 6-10-10z"
+                />
+              </g>
+            </g>
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <section class="band" id="akce">
+      <div class="in">
+        <h2>Celá hospoda jen pro vás</h2>
+        <div class="ev">
+          <div>
+            <h3>Svatby</h3>
+            <p>
+              Hostina uvnitř, přípitek na zahrádce a večer u výčepu. Pro páry, které chtějí svatbu bez
+              škrobených ubrousků.
+            </p>
+            <button class="pick" data-k="svatba">Naplánovat</button>
+          </div>
+          <div>
+            <h3>Oslavy</h3>
+            <p>Narozeniny, výročí, rozlučky i křtiny. Děti si hrají na zahradě a vy na ně od stolu vidíte.</p>
+            <button class="pick" data-k="oslava">Naplánovat</button>
+          </div>
+          <div>
+            <h3>Firemní akce</h3>
+            <p>Večírek, poděkování týmu nebo neformální setkání s partnery u točeného piva.</p>
+            <button class="pick" data-k="firma">Naplánovat</button>
+          </div>
+          <div>
+            <h3>Srazy</h3>
+            <p>Třída po letech, spolek, sportovní klub nebo parta, které už doma nestačí obývák.</p>
+            <button class="pick" data-k="sraz">Naplánovat</button>
+          </div>
+        </div>
+      </div>
+      <button class="hrib hrib-1" aria-label="Schovaný hřib">
+        <svg viewBox="0 0 40 38" aria-hidden="true"><use href="#mh" /></svg>
+      </button>
+    </section>
+
+    <section class="band" id="prostory">
+      <div class="in">
+        <h2>Lokál a dvě zahrádky</h2>
+        <div class="sp">
+          <div>
+            <button class="zoom" aria-label="Zvětšit fotku: Lokál s barem, lednicí a televizí">
+              <img src="fotky/lokal.jpg" alt="Lokál s barem, lednicí a televizí" />
+            </button>
+            <h3>Lokál s výčepem</h3>
+            <p>Klasická sousedská hospoda s barem a točeným pivem. Vstup je bezbariérový.</p>
+          </div>
+          <div>
+            <button class="zoom" aria-label="Zvětšit fotku: Stoly pod dřevěnou pergolou">
+              <img src="fotky/pergola.jpg" alt="Stoly pod dřevěnou pergolou" />
+            </button>
+            <h3>Zahrádka s pergolou</h3>
+            <p>Lavice a stoly pod střechou i ve stínu zeleně.</p>
+          </div>
+          <div>
+            <button
+              class="zoom"
+              aria-label="Zvětšit fotku: Zahrádka s pískovištěm, skluzavkou a stoly pod slunečníky"
+            >
+              <img src="fotky/deti.jpg" alt="Zahrádka s pískovištěm, skluzavkou a stoly pod slunečníky" />
+            </button>
+            <h3>Dětská zahrádka</h3>
+            <p>Pískoviště a skluzavka na druhé straně hospody, takže se baví i nejmenší svatebčané.</p>
+          </div>
+        </div>
+      </div>
+      <button class="hrib hrib-2" aria-label="Schovaný hřib">
+        <svg viewBox="0 0 40 38" aria-hidden="true"><use href="#mh" /></svg>
+      </button>
+    </section>
+
+    <section class="band" id="pivo">
+      <div class="in g">
+        <div>
+          <h2>Natočte dědovi pivo</h2>
+          <p>Podržte tlačítko a pusťte ho, až pivo dosáhne na rysku. Kohout teče pokaždé jinak rychle.</p>
+          <p class="verd" id="verd" aria-live="polite">Děda má žízeň a čas.</p>
+          <p>Nejlepší pokus: <b id="best">zatím žádný</b></p>
+        </div>
+        <div class="tap" id="tap">
+          <svg class="kohout" viewBox="0 0 120 74" aria-hidden="true">
+            <path d="M20 26h70v18H68v26H52V44H20z" fill="#d6d9d4" />
+            <path d="M52 44h6v26h-6z" fill="#9ba39d" />
+            <path d="M8 16h14v38H8z" fill="#9ba39d" />
+            <g class="pk">
+              <path d="M55 4h10v26H55z" fill="#14281f" />
+              <circle cx="60" cy="6" r="9" fill="#e8604a" />
+            </g>
+          </svg>
+          <div class="mug">
+            <i class="jet"></i><i class="lev" id="lev"></i><i class="rys"><span>ryska</span></i>
+          </div>
+          <button class="btn" id="pour">Držet a čepovat</button>
+        </div>
+      </div>
+      <button class="hrib hrib-3" aria-label="Schovaný hřib">
+        <svg viewBox="0 0 40 38" aria-hidden="true"><use href="#mh" /></svg>
+      </button>
+    </section>
+    <section class="band" id="plan">
+      <div class="in">
+        <h2>Poskládejte si akci</h2>
+        <div class="pl">
+          <form id="fm">
+            <fieldset>
+              <legend>Co se bude slavit?</legend>
+              <div class="ch">
+                <label><input type="radio" name="k" id="k-svatba" checked /><span>Svatba</span></label
+                ><label><input type="radio" name="k" id="k-oslava" /><span>Oslava</span></label
+                ><label><input type="radio" name="k" id="k-firma" /><span>Firemní akce</span></label
+                ><label><input type="radio" name="k" id="k-sraz" /><span>Sraz</span></label>
+              </div>
+            </fieldset>
+            <fieldset>
+              <legend>O co máte zájem?</legend>
+              <div class="ch">
+                <label><input type="checkbox" id="z-lokal" checked /><span>Lokál</span></label
+                ><label><input type="checkbox" id="z-pergola" checked /><span>Pergola</span></label
+                ><label><input type="checkbox" id="z-deti" /><span>Dětská zahrádka</span></label
+                ><label><input type="checkbox" id="z-gril" /><span>Grilování</span></label
+                ><label><input type="checkbox" id="z-hudba" /><span>Hudba</span></label>
+              </div>
+            </fieldset>
+            <fieldset><label class="lb" for="dat">Kdy?</label><input type="date" id="dat" /></fieldset>
+            <label class="lb" for="hostu">Kolik vás přijde? <span id="nh"></span></label
+            ><input type="range" id="hostu" min="5" max="80" value="30" />
+            <div id="crowd" aria-hidden="true"></div>
+          </form>
+          <div class="msg">
+            <div class="top">
+              <svg viewBox="0 0 240 320" aria-hidden="true"><use href="#deda" /></svg
+              ><b id="rada" aria-live="polite"></b>
+            </div>
+            <pre id="txt"></pre>
+            <form id="send">
+              <label for="jmeno">Vaše jméno</label
+              ><input id="jmeno" name="name" autocomplete="name" required /> <label for="mail">E-mail</label
+              ><input id="mail" name="email" type="email" autocomplete="email" required />
+              <label for="tel">Telefon (nepovinný)</label
+              ><input id="tel" name="telefon" type="tel" autocomplete="tel" />
+              <input
+                class="past"
+                type="checkbox"
+                name="botcheck"
+                tabindex="-1"
+                autocomplete="off"
+                aria-hidden="true"
+              />
+              <button class="btn" id="odeslat" type="submit">Odeslat poptávku</button>
+              <button class="btn druhy" id="cp" type="button">Zkopírovat text</button>
+              <p id="stav" role="status"></p>
+            </form>
+            <small
+              >Odesláním nám předáte své údaje, abychom vám mohli odpovědět. Souhlas k tomu nepotřebujeme,
+              podrobnosti jsou v <a class="gdpr" href="#soukromi">informacích o osobních údajích</a>. Kapacitu
+              a volný termín potvrdíme až při domluvě, odeslání poptávky vás k ničemu nezavazuje.</small
+            >
+          </div>
+        </div>
+      </div>
+      <button class="hrib hrib-4" aria-label="Schovaný hřib">
+        <svg viewBox="0 0 40 38" aria-hidden="true"><use href="#mh" /></svg>
+      </button>
+    </section>
+    <section class="band" id="rezervace">
+      <div class="in">
+        <h2>Jak si Houbu pronajmout</h2>
+        <ol>
+          <li>
+            <h3>Ozvěte se</h3>
+            <p>Stačí datum, přibližný počet hostů a o jakou akci jde.</p>
+          </li>
+          <li>
+            <h3>Přijďte se podívat</h3>
+            <p>Projdeme lokál i zahrádky a řekneme si, co kde bude stát.</p>
+          </li>
+          <li>
+            <h3>Domluvíme podrobnosti</h3>
+            <p>Pivo, jídlo, hudbu, výzdobu i cenu pronájmu doladíme podle vás.</p>
+          </li>
+        </ol>
+      </div>
+      <button class="hrib hrib-5" aria-label="Schovaný hřib">
+        <svg viewBox="0 0 40 38" aria-hidden="true"><use href="#mh" /></svg>
+      </button>
+    </section>
+
+    <section class="band" id="kontakt">
+      <div class="in">
+        <h2>Domluvte si termín</h2>
+        <div class="co">
+          <div>
+            <h3>Spojení</h3>
+            <dl>
+              <div>
+                <dt>Telefon</dt>
+                <dd><span class="miss">SEM TELEFON</span></dd>
+              </div>
+              <div>
+                <dt>E-mail</dt>
+                <dd><span class="miss">SEM EMAIL</span></dd>
+              </div>
+            </dl>
+          </div>
+          <div>
+            <h3>Kde nás najdete</h3>
+            <address>Železná 368<br />403 31 Ústí nad Labem-Neštěmice</address>
+            <a
+              class="btn"
+              href="https://www.google.com/maps/search/?api=1&amp;query=Pivnice+Houba&amp;query_place_id=ChIJlfzHjX6dCUcRcPumpbZNR6g"
+              >Otevřít v Mapách Google</a
+            >
+          </div>
+          <div>
+            <h3>Běžná otevírací doba</h3>
+            <dl>
+              <div>
+                <dt>Pondělí</dt>
+                <dd>zavřeno</dd>
+              </div>
+              <div>
+                <dt>Úterý až čtvrtek</dt>
+                <dd>16–22</dd>
+              </div>
+              <div>
+                <dt>Pátek a sobota</dt>
+                <dd>16–23</dd>
+              </div>
+              <div>
+                <dt>Neděle</dt>
+                <dd>16–22</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+    <footer>
+      <div class="in">
+        <p>
+          <b>Provozovatel:</b> SEM JMENO, sídlo SEM SIDLO, IČO SEM ICO, zapsaný v živnostenském rejstříku.
+        </p>
+        <p>Alkohol nalijeme jen hostům starším 18 let.</p>
+        <details id="soukromi">
+          <summary>Informace o osobních údajích</summary>
+          <h3>Kdo údaje spravuje</h3>
+          <p>
+            Správcem je provozovatel uvedený výše. Napsat můžete na SEM EMAIL nebo zavolat na SEM TELEFON.
+          </p>
+          <h3>Co zpracováváme a proč</h3>
+          <p>
+            Z formuláře jméno, e-mail, telefon, pokud ho vyplníte, a obsah poptávky. Spolu s ní se zaznamená
+            IP adresa, typ prohlížeče, čas odeslání a adresa stránky, aby šlo odfiltrovat spam. Údaje
+            používáme k odpovědi a k domluvě pronájmu.
+          </p>
+          <p>
+            Děláme to proto, že o jednání o smlouvě sami žádáte (čl. 6 odst. 1 písm. b GDPR). U ochrany před
+            spamem a u kontaktních osob firem jde o náš oprávněný zájem (písm. f). Jméno a e-mail jsou nutné,
+            bez nich vám nemůžeme odpovědět. Reklamu vám posílat nebudeme.
+          </p>
+          <h3>Komu je předáváme</h3>
+          <p>
+            Formulář doručuje služba <a href="https://web3forms.com/privacy">Web3Forms</a> (Web3Creative,
+            Indie), která pro nás údaje zpracovává a používá další dodavatele, například Amazon Web Services,
+            Cloudflare, Hetzner, CleanTalk a Akismet. Údaje se proto mohou dostat mimo Evropskou unii. Předání
+            chrání <a href="https://web3forms.com/dpa">zpracovatelská smlouva</a> a standardní smluvní doložky
+            EU. K údajům se dostane také poskytovatel našeho e-mailu a webhostingu.
+          </p>
+          <h3>Jak dlouho je máme</h3>
+          <p>
+            Poptávky, ze kterých nic nevzejde, mažeme nejpozději do 12 měsíců. Když se domluvíme, uchováme
+            údaje po dobu, kterou vyžaduje smlouva a zákon.
+          </p>
+          <h3>Vaše práva</h3>
+          <p>
+            Můžete chtít přístup k údajům, jejich opravu, výmaz, omezení zpracování nebo přenesení.
+            <b>Proti zpracování z oprávněného zájmu můžete kdykoli podat námitku.</b> Stačí nám napsat.
+            Stížnost můžete podat u Úřadu pro ochranu osobních údajů,
+            <a href="https://uoou.gov.cz">uoou.gov.cz</a>.
+          </p>
+          <h3>Cookies</h3>
+          <p>
+            Tato stránka nepoužívá cookies ani měření návštěvnosti a do vašeho zařízení nic neukládá. Údaje
+            nepoužíváme k automatickému rozhodování.
+          </p>
+        </details>
+        <p>Pivnice Houba, Ústí nad Labem-Neštěmice</p>
+      </div>
+    </footer>
+    <div id="toast" role="status"></div>
+    <dialog id="dlg" aria-label="Zvětšená fotka">
+      <img id="big" alt="" /><button class="btn" id="cl">Zavřít</button>
+    </dialog>
+    <svg width="0" height="0" class="sklad" aria-hidden="true">
+      <g id="mh">
+        <path d="M14 18h12q-1 10 3 18-9 4-18 0 4-8 3-18z" fill="#f4e3c1" />
+        <path d="M2 20C3 6 12 2 20 2s17 4 18 18q-18 6-36 0z" fill="#a4552a" />
+        <path d="M7 16q2-8 9-10-4 5-4 10z" fill="#dc9356" />
+      </g>
+    </svg>
+    <script src="script.js"></script>
+  </body>
+</html>
